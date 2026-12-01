@@ -1,0 +1,3 @@
+- chkd psu & repl faulty ssd
+- updated bios fw and os patches
+- cfg dns and vpn w/ cust account
